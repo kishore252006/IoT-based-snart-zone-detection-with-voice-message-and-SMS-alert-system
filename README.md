@@ -1,0 +1,2 @@
+# IoT-based-snart-zone-detection-with-voice-message-and-SMS-alert-system
+The IoT-Based Smart Zone Detection System improves road safety by detecting when a vehicle enters sensitive zones such as schools or hospitals using GPS and geofencing. The system uses an ESP32 microcontroller to trigger voice alerts inside the vehicle and send SMS notifications, helping drivers stay alert and reduce accidents.
